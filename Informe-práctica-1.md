@@ -1,0 +1,1 @@
+La práctica 1 consistía en la creación de un usuario en GitHub siguiendo el pdf. A continuación se crean las tareas con la asignación a la persona que debe realizar las tareas pendientes.  
