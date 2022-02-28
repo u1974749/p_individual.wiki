@@ -1,0 +1,1 @@
+La práctica 2 consistía en seguir una serie de pasos. El primero es crear un token, para ello nos dirigimos a los settings.
