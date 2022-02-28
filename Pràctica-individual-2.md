@@ -1,1 +1,1 @@
-La práctica 2 consistía en seguir una serie de pasos. El primero es crear un token, para ello nos dirigimos a los settings.
+La práctica 2 consistía en seguir una serie de pasos. El primero es crear un token, para ello nos dirigimos a los settings, abajo del todo pulsamos los developer settings, a continuación nos dirigimos a personal access tokens y creamos un token al pulsar generate token. Por último seleccionamos el primer botón y lo generamos.
