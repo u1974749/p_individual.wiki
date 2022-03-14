@@ -1,0 +1,1 @@
+Tras crear los issues correspondientes, se hace una carpeta con los ficheros descargados del moodle. Estos se linkean con el menú principal a través de un botón que nos lleve a la práctica 3.
